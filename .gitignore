@@ -1,0 +1,5 @@
+raw/
+data/data_gb.csv
+.venv/
+.ipynb_checkpoints/
+__pycache__/

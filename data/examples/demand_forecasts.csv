@@ -1,0 +1,3 @@
+dataset,demand,publishTime,startTime,settlementDate,settlementPeriod,boundary
+NDF,27050,2024-01-12T23:47:00Z,2024-01-13T23:00:00Z,2024-01-13,47,N
+NDF,25990,2024-01-12T23:47:00Z,2024-01-13T23:30:00Z,2024-01-13,48,N

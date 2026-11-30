@@ -1,0 +1,5 @@
+utc_half_hour,provider,price,volume
+23:00,A,60,120
+23:00,B,90,40
+23:30,A,100,60
+23:30,B,0,0
