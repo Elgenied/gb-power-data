@@ -1,0 +1,42 @@
+{
+  "3": {
+    "12": {
+      "name": "clear_market_min",
+      "sha256": "f465027787f3fd7fd0d3f8ffbc400848d1caeda1d6d71fb27e5601126c3457b6"
+    },
+    "20": {
+      "name": "clear_market_foc",
+      "sha256": "e5dd393220d22694c8c2517da67620827bb1b4ef34ab95e4503ca84eb1cca3ff"
+    }
+  },
+  "4": {
+    "10": {
+      "name": "clear_market_profit",
+      "sha256": "c93bf7f8518987f33b70cc4956b68ba13396f71b5f3941fba903e54a8bf2aa6e"
+    },
+    "15": {
+      "name": "clear_market_invest",
+      "sha256": "58bf6a0a5d161d11be435b778efb0dbff5ba371e76e93f4be117f73f10706c03"
+    },
+    "22": {
+      "name": "clear_market_foc",
+      "sha256": "42db1a5c12bd8404f757a1b0aa601af91bcee12add71a35b143606411b4b21cf"
+    }
+  },
+  "5": {
+    "11": {
+      "name": "clear_market_invest",
+      "sha256": "fe673990a167558fdf6b8b3abcb9d931cec5e3407afc8645a94f9f67b3c40511"
+    },
+    "27": {
+      "name": "clear_market_equilibrium",
+      "sha256": "c29efccf49a5d66450c170bdd0fa21c64c7dfb1917b368275ff7e7a44dc946ce"
+    }
+  },
+  "6": {
+    "15": {
+      "name": "clear_market_at_t_simple",
+      "sha256": "3721cd792873a796306dd5aa7e79960babc724fc6ce9bff76974de5eb9e9cf46"
+    }
+  }
+}

@@ -1,5 +1,10 @@
 raw/
 data/data_gb.csv
+data/data_gb_supply.csv
+data/data_gb_clustered_*.csv
+data/regional_states.csv
+runs/
+solver/
 .venv/
 .ipynb_checkpoints/
 __pycache__/

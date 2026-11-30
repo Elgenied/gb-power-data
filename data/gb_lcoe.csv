@@ -1,0 +1,5 @@
+technology,commissioning_year,price_base_year,scenario,lcoe_gbp_per_mwh,source
+Offshore wind,2030,2021,DESNZ 2023 central,39,https://assets.publishing.service.gov.uk/media/6556027d046ed400148b99fe/electricity-generation-costs-2023.pdf#page=27
+Onshore wind,2030,2021,DESNZ 2023 central,36,https://assets.publishing.service.gov.uk/media/6556027d046ed400148b99fe/electricity-generation-costs-2023.pdf#page=27
+Large-scale solar,2030,2021,DESNZ 2023 central,37,https://assets.publishing.service.gov.uk/media/6556027d046ed400148b99fe/electricity-generation-costs-2023.pdf#page=27
+CCGT H class,2030,2021,DESNZ 2023 central,139,https://assets.publishing.service.gov.uk/media/6556027d046ed400148b99fe/electricity-generation-costs-2023.pdf#page=27

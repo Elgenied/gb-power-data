@@ -1,0 +1,13 @@
+region,technology,capacity_mw,mc_gbp_mwh,tco2_mwh
+England and Wales,gas1,13720.005000000001,60.33287543522716,0.394
+England and Wales,gas2,13720.005000000001,72.90222448423282,0.394
+England and Wales,gas3,3048.8900000000003,97.20296597897708,0.651
+England and Wales,hydronuc,4812.4903,8.0,0.0
+England and Wales,biomass,3666.176,65.0,0.12
+England and Wales,wind,0.0,0.0,0.0
+Scotland,gas1,0.0,69.98613550486351,0.394
+Scotland,gas2,1180.0,69.98613550486351,0.394
+Scotland,gas3,0.0,69.98613550486351,0.651
+Scotland,hydronuc,2456.0805,8.0,0.0
+Scotland,biomass,108.8,66.0,0.12
+Scotland,wind,0.0,0.0,0.0
