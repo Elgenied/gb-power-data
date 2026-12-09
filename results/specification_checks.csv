@@ -1,0 +1,7 @@
+outcome,specification,term,estimate,se,lower,upper,n,clusters,r_squared
+system_costs,Main 2024,wind_forecast,1.271399794,0.073013952,1.124886581,1.417913007,8751,53,0.584490783
+system_costs,Month clusters (only 12),wind_forecast,1.271399794,0.097056929,1.057778935,1.485020653,8751,12,0.584490783
+system_costs,Date + hour effects,wind_forecast,1.241944473,0.110748291,1.019711768,1.464177178,8751,53,0.764728500
+system_costs,Exclude outer 1% of costs,wind_forecast,1.217925144,0.062395438,1.092719538,1.343130749,8663,53,0.603443563
+system_costs,Cost-only availability,wind_forecast,1.271336089,0.073027170,1.124796352,1.417875827,8752,53,0.584467431
+system_costs,2023 eligible hours (selected seasons),wind_forecast,1.371026985,0.162196395,1.041404252,1.700649718,5725,35,0.494054358

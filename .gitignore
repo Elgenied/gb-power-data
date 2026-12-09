@@ -1,4 +1,7 @@
 raw/
+data/gb_hourly.csv
+data/source_manifest.csv
+*.pyc
 data/data_gb.csv
 data/data_gb_supply.csv
 data/data_gb_clustered_*.csv

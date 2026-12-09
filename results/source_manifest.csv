@@ -1,0 +1,325 @@
+file,bytes,sha256,source,cache_content
+demand2023.csv,1732679,cb6f7b91dd6a5defbdd918e3db440b8e6cec5855ef18a8715bb8e294b50cfa23,https://www.neso.energy/data-portal/historic-demand-data,source records
+demand2024.csv,1809707,fa7895b6e9ab5eb1b450949d969cb18ffeb6005359fc71c79c87e1c47e59cac6,https://www.neso.energy/data-portal/historic-demand-data,source records
+cost2022.csv,1390897,1f2a76c76cb703cac39177a11843a5c6a3607d65c474cd872639a5f107722690,https://www.neso.energy/data-portal/daily-balancing-costs-balancing-services-use-system,source records
+cost2023.csv,1402355,ca9a40841b28ba47f0a114ea15e275440894fee0db84a2530c6450f12913f569,https://www.neso.energy/data-portal/daily-balancing-costs-balancing-services-use-system,source records
+cost2024.csv,1429537,ce421c9670be4efb4f7be012a6c8c5535a515d670a976895e9dc0e811b0b99a5,https://www.neso.energy/data-portal/daily-balancing-costs-balancing-services-use-system,source records
+wind2022.csv,714525,21f32d56505ae2ba0c5ff172046d35f4573363af9a9e4e54fbb0e55856ab45fd,https://www.neso.energy/data-portal/monthly-operational-metered-wind-output,source records
+wind2023.csv,720416,4a4fd2373e540e3d5659ce1df508f8e1455d0a7fdf1c798fe0ae3aaaab5ae1f4,https://www.neso.energy/data-portal/monthly-operational-metered-wind-output,source records
+wind2024.csv,719991,90402ee1065d84d7bfad1cd5137c7323993e4f2f85fc40e2d5750d9290d465cd,https://www.neso.energy/data-portal/monthly-operational-metered-wind-output,source records
+wind_forecast.csv,9822975,fc2e726b6c8cebdbb0d64997f64abbb53a26dca1deb2e043fa223af685cdeb1c,https://www.neso.energy/data-portal/day-ahead-wind-forecast,source records
+MID_20230101.csv.gz,6029,8716e2d9c52b53ccdf0f1ce2f469a14e2c6746f7229ce98bb574e003cb21ec20,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230108.csv.gz,5972,d28f1c9435a782cbe94d357f828c7fdf292f2ea1d513358af30096db93762d2b,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230115.csv.gz,5950,f6d010d25b7098d0fe8be3f12ae94f988e90993399717e1b3032f9621083e48d,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230122.csv.gz,5921,5bccebe5163fb11a8ed75e1b460947a852ab59b23ec42b085aa4fe86fa83d4da,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230129.csv.gz,5983,dd6058c5d48e3ffb73b0b14df37b2af1c0a23de13840ae197652eca730a6211c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230205.csv.gz,5927,d65548e3385ad8853c8911380daca349740c2fd20209d13f7c63a19961da7e2e,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230212.csv.gz,5981,0a1b23ee4bff0651faf887e388e26aa39d19df563e7f5c3cdf4d19e477478c99,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230219.csv.gz,5932,969936506337250acb2823d97d73a1b29ae4466dc1c561fbee2ebd08c9cd67e0,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230226.csv.gz,5933,43e1f6cc60a58c95b8a11aeece8cb8fe1eb93c411b18baff77a5428f380c1717,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230305.csv.gz,5976,0818d6b23d41bcce3ee506ee4cb9cc50eb34eb7db52f1786b3971c6063463073,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230312.csv.gz,5967,8a3905a6b198bf571eee0015719082e35003cf93e2b7912a77ec97cf479517f0,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230319.csv.gz,5909,7309b202ff118e28f855677711e87c56198089a80cb0511443c4370ad281787d,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230326.csv.gz,5930,c999d9c1545ee1294184abe9b1ee78135b2b072a395d18f0f4342d00e9f3d4ea,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230402.csv.gz,5974,ca5d31713f520c31bc7622e5e60bc01d58a8ba923aa0f882844e2cbc86b728e3,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230409.csv.gz,5965,966411c161e4a3dc98e656fffe0df74a8101373114cbc49fccd873691e206c99,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230416.csv.gz,5962,3951297fdede0ee903ee00cac93393d06e12d524dee7291e9a021550fc66ab1d,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230423.csv.gz,5988,8434ace4fb4929d4ab8abf3836df326580d880c2bf8d2c67e5bce95f1bba5c1c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230430.csv.gz,5917,1f22802fddc138f138ec946b32f77d29a00207bf1cd915e889efac4f9dea7309,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230507.csv.gz,5889,82b2282410f66878cca0a8c09ec3ce047bc1da86ece09f879342cf2d7aeae10b,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230514.csv.gz,5862,daff1fac085173899f91672bf573dd004bd920b57701f530867f021970e7f871,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230521.csv.gz,5878,679a46cba657969e881c76d31dbb49a68b7cdb9b0f4b5c100db5cababc300ddd,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230528.csv.gz,5845,8c3ad0c78a6054331e48df9296a10a439a0cf7874ce43da45c40ceb1e18da47c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230604.csv.gz,5886,1082e447ae408d36ff22ea3acc72980024e6bee6e245699755f8431f7f3324a3,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230611.csv.gz,5957,fca8524bb06d6150a69001dbd7f937b653dad099440f943ecf49195b0197b41d,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230618.csv.gz,5926,e64f902e952053f4605b25a6664a7add6e0ed0920c1569affcdda146c9a5c06c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230625.csv.gz,5936,1cb58b310647c8839084b7dd0fc4f552d21169e92c1a9aac715e6f3114f90bc8,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230702.csv.gz,6042,fe5ca519ec687bb50aad10d570cd5257c397b6cd2558d2172ef0ab2d8053d5f5,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230709.csv.gz,5984,88f456f1c6888cd7f35481a859958edfad23309263a16e497ffbc0f7bcfa4908,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230716.csv.gz,5881,d79fe683d14c0bd68d921deb9b6562eca640504570e5959da45aedf82af5b00d,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230723.csv.gz,5954,2a2659240209ec6898115db14a094f2e711d91ce20ff88df659aeacf307fd886,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230730.csv.gz,5927,8ab43a3cfa50edc5ae6fc6dcfd1ed8445258d2306ce45c56dec72e349f0814e1,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230806.csv.gz,5845,b489e6befec0e2e8e6e7072c3d3eec120bbe48012749fab9f5f4b79fa8b905cd,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230813.csv.gz,5978,a78d5df75c94372cdedb03d8c0a4b9de0bd160eaa6f8e38fe25f3170a035c55a,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230820.csv.gz,5935,0ead688c5a5dea05137d197b05dcc2d76e1ca9f46b3adf595b13eaadfe9ce1e9,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230827.csv.gz,5854,aaa710ddea8408f033098bfcceda2e3b5f353b59433948c847267b2f8243fd94,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230903.csv.gz,5952,9f0c5fb6aa0fbb081eb9c56abf987f663382150295addcc642f1d0e6ca2a0cc8,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230910.csv.gz,5923,750858dc2daa795e8897d507a704ce4448b8fa74abd6e99f7c02ed84086526a4,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230917.csv.gz,5920,8bc9a83d634db187db6fb49883e7375ca547422fc44be3efcc68b2da2087acc1,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20230924.csv.gz,6080,2ea92bb83b259ceb6ac535a2a09463a687af6144a44dd8211cf19ee0d65cfa06,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231001.csv.gz,6000,982fd31013775fa6ec07d8142b2d8c9619b463bb69bd93cd248b6b469f4f06f2,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231008.csv.gz,5988,5977e14c311307a60621800f959b58e27be60f711d5b9aa8ff953ddafe724636,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231015.csv.gz,5960,8f08105359d800e3e684348329d32fd5e86d8ea9634cd62e55575be1ebe2dc48,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231022.csv.gz,5974,1a14e0ce58a36683a08d1e51bd796709800d897a0a8ed5d64708d4fb6214632b,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231029.csv.gz,5935,65b855aab3c878729783bf1a73767d36d359c63645773ee663fe390a97a4d7d2,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231105.csv.gz,5957,d75422aee02ef39a23d74ade1cf3c16a24aaf01dc9aee441e6710f6cf470b379,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231112.csv.gz,5909,d8a7f1ab9571b3e9bb3330d91ea1eae7c086a4a78428be02c8c434f8b1e4a79e,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231119.csv.gz,5945,901f971751344045e7807b60180e4a8c9127c99f52357a71860ee5a771ff9e8a,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231126.csv.gz,5933,63004807c0cc59297cf339d08883c6849ac0af766e0002711e5c77ee6c2e7514,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231203.csv.gz,6018,c25905f54b3954117eeaff30b04c63049bb92d2255924d3847e4a46860e9ac85,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231210.csv.gz,5934,cabafffe87bb7c8c2c87001bbebb470ef8373469e421aa38f5ca8679fe8c393e,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231217.csv.gz,5898,15639c5f139e5df2020ad565e7d786cbb33f7251468378b5d815b1fcbdd66f68,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231224.csv.gz,5912,9f43e580a3e99646a4c5bbfab86c04e4afa122b1a3d55c53fb33d5fb959969b4,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20231231.csv.gz,5942,f41a3cee5bd04452b28f0e25626c68df5dfa831f96473ea1bbdaab84a6826b27,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240107.csv.gz,5907,dcab74d1a0443d0a640980d8114bc3a3e5c7b0297cc6660d7b331cd08dc6cdae,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240114.csv.gz,5903,30a7c23cc26a160d363a3beb901a888c53ec6e08015196bbbd8955d7a1fb81d3,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240121.csv.gz,5941,3a6a575f0a4c3d107a623875a4dc49b37e812681e31eb57444a16b70e8c1c51c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240128.csv.gz,5859,4c922027b763ced3057efb3adc30d25f861d31c2f61fcc3bf12025aaf3f3cee2,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240204.csv.gz,5892,d8f16037d32facc2385fe03cd0df3a873680dc4e59a7b15c49eb6fb06ad954dc,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240211.csv.gz,5889,78685dff27a8521dd2e163d4b2b504bc7a8608f3ac36e0a5dd442fb9c8f18d34,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240218.csv.gz,5911,26771d6c12b1949557ea032cb56b2aa25347ecd2f7c19f461a2fdbcd2c337a9c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240225.csv.gz,5907,7e92dd28bf11f023ef875fde900ef72c4cd42c63c3d807de5b02ced0647006bd,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240303.csv.gz,5943,37552796543270a69040bdc4711d0f9324b31660712fa78ba1b1de8908c847af,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240310.csv.gz,5934,a9b7be42f686422afc96023c1f02c1d3d6b6ce9c3a9aef1f991c3933dfaff341,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240317.csv.gz,5916,9ff970038b34cb312c6e536f067a58845ef910ef14d70912ae8de25b25d183b0,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240324.csv.gz,5917,3c418f5b1aae7d518ae3f02b1e90a05ba34ce21123ec30b2f78733059f70f5c6,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240331.csv.gz,5926,a79a8a90b532670bd3abceb3d72281ae6c73ecf96f0fc9cad30f85438c1c6f24,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240407.csv.gz,5943,f47acd6c3dc859725ac8477c41faf167e142c30796f13ccf4890fdfc3f61e38f,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240414.csv.gz,6026,c4bc074ac45cf139371cc7c7c2803265cb9e4c38069ff9e34d374a3b5eafdb0c,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240421.csv.gz,6014,9fef1ed2e050a554e97715183d2d1a7990026a45af88a49a6b856fcc87cc513f,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240428.csv.gz,5956,0154dd2d0a44d97f6a8df4a5729863a12ec59be1feef3c18ff93f9ba260226da,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240505.csv.gz,5848,6e135d321a3dcaa2c2dea2d61225e1ee360758fc349e162a1257806f2e61e050,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240512.csv.gz,5902,5a672b0f75db54804a666fcbe549c5cae5a40d891ea4b4122275aac3daef5f9e,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240519.csv.gz,5905,c5668bb6f601d768f420f141c9f256eb7aea09317987506f26a35145d96aeffb,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240526.csv.gz,5921,19504ba59e4fa0681bcca3d4acb902f977f743ae7ede209a80167aaa5904f161,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240602.csv.gz,6012,8c5856be30fa7c7118f399d1de6b6a70f46ca2d237ba6a986fe8a796ca26dcd2,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240609.csv.gz,5949,0bd468f9d3f6a787393b7e238e311a3651abea009496d3e3741e13cf87a332ce,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240616.csv.gz,5854,f1ecd3d2422fe8a237d14c125391abec4a20e4839d7af017b312fd46b6f46ecc,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240623.csv.gz,6011,47e86b70aa3ac622e043358b1b7e8b6910f4c5d99005dfae4ab0b7d9c12bca37,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240630.csv.gz,6010,dbeef85dccf32c974a148acb172a25373885bc319fba32439ade735e1c326ed9,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240707.csv.gz,5896,1ad9b48b6691ac0e29a59fd1c78b83db5ada02a68d49edde54bbbf96b3bc85a2,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240714.csv.gz,5936,bc25a72c63663189bc1cf900ecc0a6c0ea570f95bf43944d6d2459f90cc02b36,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240721.csv.gz,5958,695d71890b5da97c8f8f1e5286e4c1c44acf08fb02409aebbfb92d0306c6e1a4,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240728.csv.gz,5886,4cee1d102b24265e0686600c21a1597fb731a7cc1714f55f984b0841ac85ad95,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240804.csv.gz,5989,a6fe63ff5d4729fa6c7bdd1bfa6c7809adabc7ef7c68c7306f80126f1dc55083,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240811.csv.gz,6007,18d06513d6206e293899d747a529af3e8127a47a1f788ab0bd43e5bc906d180f,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240818.csv.gz,5986,29c29692a21b1260849014b1ab89fd66bc639546d9e16cb2387ed393f12f3170,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240825.csv.gz,5983,19806832cece866a5ba1fe96c1e3ec0e93066c65918fbc5fa24557ecae746771,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240901.csv.gz,5979,b6ffced641b4cf8c41adc67e729b2f1106cc21681c20edb2b5092ec8e91eba03,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240908.csv.gz,5962,5c66a1404ca07f96ca8918ac82e1f07450166122571c9af8df89b427b4e53df7,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240915.csv.gz,5916,219d289fb63e8f9cac832400285714449e910a49a94a36d945f6682866dbc767,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240922.csv.gz,5991,e0c7431a82b4553d0ed209b1ef42ecbd17adf86e629967e512d3ed3571b58221,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20240929.csv.gz,5980,732e73539c60bb8c6bc4b4a859be7f2bfa263b9b24fa4adb06d3c9e04cbe5654,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241006.csv.gz,5991,ca66923e8f1a38eb75c07cdf85553d73fd8bbd125027fb5f6bd8cd15aebfe2b1,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241013.csv.gz,6040,0e4315eb4180b9a33b47ab1f0c3be2a79497911c10f60a24e71a3828d5cb6a66,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241020.csv.gz,5948,db3412f9a5865d902a4dd444bcb725759a46a4c7762b52f69410987efa5987ef,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241027.csv.gz,5933,4f4faa9d20bbf69adc93fe657d2500be87bb0fe26fec5df7ab12bdc804b60800,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241103.csv.gz,5987,f61849d9c71da077d0feef1185f36c34e2d6f7d4f2b261d153e353e366f28086,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241110.csv.gz,5905,64de9f236f4f80fcb1ed9664941d7a059440b9549d22bbbff4464542fecb39c1,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241117.csv.gz,5927,5dba6eb845a979073551a7eaf02204a09f55df0783cef616408acf53f49012b4,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241124.csv.gz,5972,27bb500f9ba58826599d10bc5fff3a29c20823ba2e17c25c5248ae2dc8f1ccf6,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241201.csv.gz,6006,6d48ee3dd3d3f5c3d10483a3a2f0d781fce7a49ed72cc9f3ccde3293f7f99d4f,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241208.csv.gz,6018,37ae674ee13fcc3b4c809fa396412b6a0d549eb2d375ff8419f7132d51427fec,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241215.csv.gz,5911,35269d6b19b6262eb9338e3d8568851396ff7288cb1361105700832e65950daa,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241222.csv.gz,5947,78af358c88d697e95564bbed84f08ad33eeb37270f1bfad0245f8dcf0187c7ba,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+MID_20241229.csv.gz,2664,0cccf8bede42eeeec95bf96379b402a97d33b90bd02a70b6884060c7e1b355d7,https://data.elexon.co.uk/bmrs/api/v1/datasets/MID/stream,source records
+NDF_20221231.csv.gz,2985,198d9941b749c834ea901118e3b3f7c024e3e11f27a421a999e3c833014b8f8b,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230107.csv.gz,2980,284fa3c5bee28cb2b3b5424327e9b5bef59fb3314cfe921700403c447770f9c5,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230114.csv.gz,2980,48e4bfa82916a64ffbe478c7001c07be3163730afb3ce4b86fee733eb1f28c19,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230121.csv.gz,2920,fd991ab5dc58b45fa1866778144a8cae0e4d9b30f6fbb97d08cda55f597be67a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230128.csv.gz,2960,5560a67ce121a0f467d29c09dbd3b40c9214062bedb0d746fc620a9993623614,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230204.csv.gz,2969,d46d7c246ab9012ad8a5bbe942fc8b08671195a26003b67d8d27efad21d96c9e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230211.csv.gz,2938,4defece6e3113455723202f082887c67676101450ff07baf35d2486d4f40c199,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230218.csv.gz,2954,18902e0d50ebdd62b1bc7c3779d88a04347ba2524ae3533fa1281a8124c585cf,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230225.csv.gz,2920,ba003fcb2bac976b2e8442ff05d2e8f9eeaa20d41d0335ac87e9625df5d4c326,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230304.csv.gz,2949,2e91954fe24a71f680997650b75d89761b5fb9b3926e936932b8fcc7777dc17c,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230311.csv.gz,2973,f90970c8d6c111e6c85c076dc7720468036d09c794e64f0006ef653ea26b5870,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230318.csv.gz,2941,0373947a779e7fe43af0483f2d5d94d0eb45d451cfc0064787e1716f206a5087,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230325.csv.gz,2992,472dbc99e5156f40705039f71ac4c806ad9af91b99ca9d8b86dece603780c576,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230401.csv.gz,3032,a4ec57f2218c07c77561e8688b53731b5bdc781594c595847a8bead92eb6265e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230408.csv.gz,3014,0f991b56e10cd132b16939a4cc9adec8e6fc0706f36bb5144910cd55d1bcd525,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230415.csv.gz,2976,f5ffdf4826c6d6e8a4d73b38b25e60c16f8b2543cf2e66f3859ccc15a6fb7fb6,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230422.csv.gz,3014,a24530b300bc89d1ed330a0ec0149d55b05111f0eaa143c02b42624a88f3beb4,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230429.csv.gz,2988,86a3cc6a199ce26988cf3b4233aec1e867de48a5998a923666e6b5070b837f54,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230506.csv.gz,3009,e4fec80af9ad26648ccf99ba599fa25ac0ad0ec438de85b022f513c89a4ce43e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230513.csv.gz,2945,ee81c892b74d698614d718b95753dbdefc5b282ca1fc9b6db5c44979a49137c1,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230520.csv.gz,3001,08b2b2a94ad281bd39df189988028ecc2ba3430aa9f1cfe51a5881ebbcc8fe11,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230527.csv.gz,2985,21cbe6a5d2c00f732a1665d46c30d01c4a58cc5449b94a57980a277067b38745,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230603.csv.gz,2998,5c9efcbf9d3f9d181e44577841b0fbcf2d206395e7be42438538bd093f19af26,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230610.csv.gz,3002,df73f3a78351f068a1cdf17f6a06d17711e21aa0bac131b678229cf79b4d1070,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230617.csv.gz,3013,2bbd62050e75427470fb7f21aecc7c68f8f32221bc1a3764c729ff9a8422e137,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230624.csv.gz,3043,d760c9ae1825f405e2af17ddd2f8ace31d573215d17423be2c8a7095111e7b6e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230701.csv.gz,3021,7258d33c5b34f4ed78fe2929484036819a4293348ef66b07edf89a3f9d9a368b,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230708.csv.gz,3042,7b7752d91df2eec306a64c35e14473b79a2d6c76e691d4aed59a34ea46703c40,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230715.csv.gz,3012,15e059580ff0fb8b7cddb980c952c26c1a98f0b51674d0ed1e1bd0b3e199cec9,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230722.csv.gz,3021,dcfa576d14e45742a7e4792bf1433c6dcc086206e6e658143b3e54d6b14820a1,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230729.csv.gz,2990,0ef201f127220aa4402049ab5a61a80c58df91bb0ef90cf6e33eb814344af456,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230805.csv.gz,3032,a8bf4ab1186b8fe43e4da489eb2357bdbb664e8cc0f75c8b1fef8d32506168d1,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230812.csv.gz,3036,9671f7d9ed226375e83534aeea8dc6b9e3e0e3ac2562d55b76960044d83c7b9e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230819.csv.gz,3018,efed1b6ee4abe2dcd42397c70edd6cedaf6f0353c64be3bf4ee961d00980f686,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230826.csv.gz,3041,f29f2b3d985cf4b58932392b0745550adf226a7b6fba04d2745662c8a5d96d3a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230902.csv.gz,3011,e155dfb065a705c4d8c451f39e0e0b9c16a2996831fb8724b3a7216616356777,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230909.csv.gz,3025,3b4da0b95d3eb74a1ce6b5c1e684710592489579342d9badac59dc9383342f1f,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230916.csv.gz,3036,600066e03e50f0ea044ef177098281b2a443d49f1fb1b92553242d7104e1fcaa,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230923.csv.gz,3035,d3d8362d39a08885d8e2d262630bc37c2ce02f881b941104b2f885339826f45a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20230930.csv.gz,3023,1c65114b641d4332af526aaf6ef5dfaad6add35b8faf963d53a4637043f0fb1f,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231007.csv.gz,3043,43b3746ca65f39f037628b61b3f55fe66340d46e1671191c9c572b1423de3634,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231014.csv.gz,3015,0c5d3bd84396041371f1047607d469d3798ed535be5bf87881146e7410813041,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231021.csv.gz,3049,1d26618dca051edc6ffda456e447fbbd66e82ee1bc34bbefcf4c8c7a6f9854b9,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231028.csv.gz,2976,2336a45b88bca247811fc24c68bc2c51f0ceebbcb73c5eeb26e49ab72c4a871c,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231104.csv.gz,2962,75f150146f44dedf7800acb016e1b0882a899a7aaf1bb16a628dadbb7e869bd9,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231111.csv.gz,2955,143b10d79c12220dbe03fc9dfa2490404d3df321b4965e871fc95fe6cb5a0bc3,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231118.csv.gz,2942,b8172429a91d9f514fafd955e1e3261343bdd9f8d800cec8eb1a2df912a08928,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231125.csv.gz,2991,ff5b571d4f2bd49768141772f3370979ac05531037ff2f08e409625148764e95,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231202.csv.gz,2965,b088d1edc86697a964591ca58c548ec36fff088e22623a5ddd752c578180a530,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231209.csv.gz,2965,b7231bac96c23105d9cf39f146824da76cd480c224f133135ad894e2a4674ad1,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231216.csv.gz,2989,59dcfaa4005123bd6c6584552dd28e80938f324e3a893cf5bdd99438b3066c19,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231223.csv.gz,2944,a3e8066f9c7165ccab31fb41b7cc0f6bdc21191d902ba86939863d623652bfc0,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20231230.csv.gz,2986,6d74cac0f0b7a0594be107fd73a4e79cb3376993b31d28d3b3226c3ce5e9fc2e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240106.csv.gz,2941,577eacf31a112a56ba338993654140a76a8957f549825f364ea1d24a2c225820,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240113.csv.gz,2992,d956172c7853e18cfc0cbc18a7bf55ef40e2463b2bcac10f49a575068d1e6acf,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240120.csv.gz,2980,8c642ef3c298047f53c74fcd992753f9b1f0114e9aa27bb894f95554b897d7d0,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240127.csv.gz,2963,4efaea0fc19371baa4619f450e234e7afe6b43199155f80a8d042fdbc03b0e5b,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240203.csv.gz,2956,6f2c9738eac8ccd7c360344a2e769181a7f6b9a7a76087f32a4c2752f32c4cff,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240210.csv.gz,2936,7f56bc760e24bdab625e8b98041767d87ad5042e0215951a0ed74261c3435b22,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240217.csv.gz,2935,0d666bc2f44662d03e53db431385cd93a6cfadde4b178cb3a16488b6bb998df7,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240224.csv.gz,2943,44a37e8167c2eccf31e3f5f61fb6420d3969a8dca88cababfeb482f23f8c8002,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240302.csv.gz,2974,240e2611dfec7632e86473689da6fd961912b0a6d66facc4583974a8b96e27fd,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240309.csv.gz,2946,02595e5cef9cc3570df7ebc58167945cdf477850f637937a28e6a871bff2aa0d,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240316.csv.gz,2960,cf8e547f5e4cb45e3bcc315ce13a379bfcd5ee12fe7739c4b0e3355acd80f3ef,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240323.csv.gz,2920,acb32b6fdb734ef671a75149384d11aabc9c1acf5ba8cbda3e0508314dda5e44,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240330.csv.gz,2990,8e86afe7732e7a5527deaf3cf965c692a99002fa8b988fc6db0ad9619d711eb2,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240406.csv.gz,3036,8f98bfcf212a0356e1240d194ec7c58ad8e172d0aca2c1d6b7b7dde7dd6dedc3,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240413.csv.gz,3033,747ee303b33ffecdd39e355604d84e667d26bbebd080bfcbedac30a6d5e9e495,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240420.csv.gz,3010,d57b5646cc069d10b07e9a6f7b08422307a1c216f625301ac658762aa9cfac9a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240427.csv.gz,3008,841f79ed415d4e1a0000090dc8700e4764fddf4fdf11d47b24d74f81ad351679,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240504.csv.gz,2980,6fdf55e0659cb2a3854e87820111ecc30ba86efa16532e0e4cf248b3ab20fbd8,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240511.csv.gz,3011,cfe5710b4ad1a6c086d3ca993641a4f60cd7c2119d02561438bdaf2ece25ba61,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240518.csv.gz,3037,d67580c3c96cb2c91b62b201134d9fb9fe51c411dcfd84b4e10e7f5f735da134,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240525.csv.gz,2979,d9fa6194250e0a1d76bc323ceac63646721bac81601af981ce74349201304ce4,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240601.csv.gz,2985,2e5d68539c841fe435362eebf8fa83e32306e472b763563e926fb029883f5750,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240608.csv.gz,3006,555a772765bf7b56dd3a873a8dcc6ea9ffb9774fdf2329bc3489851a9e83ec83,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240615.csv.gz,3026,b0e8da2a35c2d1ce456cacf95317d92bf525b4edb6f9b3983555fef76459bf43,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240622.csv.gz,3029,730138296a3e790033559b2b75356ced4ab92e7505da85f3c84cde6bf14e3100,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240629.csv.gz,3008,fc4f587280c4ab3315a9a4a93bb7e9bc614d5bdb534e389196fef7321b1970ee,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240706.csv.gz,3034,1f49db87723c0f01997bbe398834c679368cfe15a326299efdb8f839d94adc8c,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240713.csv.gz,3011,937437b33064bc01b07715181159b11c315f2b424fc441922e434a388bb7cf2f,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240720.csv.gz,2996,3acdf2639e8cd1da339d147df23a2fcf45fc46359090869f106df5ed6d63507e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240727.csv.gz,3027,9cd1e961ed4406fbb04e296cd0d6e9f5a83de088a3981ebdda3316ca8e919c4a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240803.csv.gz,3029,e870e2436810f595c5aaec779751742e253b287f677e54d0294f37fc1bff7267,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240810.csv.gz,3014,2b59b3db5baca4338e1b48015ee57ac518368ae0dcf56d97a46a92865d0ba5cf,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240817.csv.gz,3025,2b4fb73ec4d6bd72f50404a1017a6653cbd1fde4d74aeaad0014681a8111e6da,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240824.csv.gz,3023,76c9c1c02d26ed46738f33627aeacc6a88c7750308e46916f3af716e8219c0d5,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240831.csv.gz,3002,d30210e64326a8934ff6b4e5ad3aa08c1c6d5fe7da74832d5d94f004184f9b2a,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240907.csv.gz,3014,e5c41c40f2d65ce6e8c03fb375221eeb45f0533d74dc7ac23f090f45ab390ad3,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240914.csv.gz,3007,24ae9cacab0b0fbc7b3aa2f05d1a6bdab2d420a12b670aadcfcb46ec7edec0b8,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240921.csv.gz,3005,78fb56113cbe3d23f79dad3a5cbc30927ee529de65d90fcdb8fbb385614ab86e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20240928.csv.gz,3041,711966ec1631613c035a91007e05b4f8fdd7467f4bac7729acc99f734be8ea70,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241005.csv.gz,3017,c1109caaa28a6b47a32f7f105ae8c95bfa5efab687d0cb8b8e104da915eee242,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241012.csv.gz,3032,d262ca48bc18a0cdd214628b45a0db9f1d2526e6fed684013dcf7f2f7ed7ac3d,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241019.csv.gz,3075,8c25c26c05786aaf3e34cf57c10fa16b040b0d09c34169507a94b2d53ebdbf00,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241026.csv.gz,2952,af56b6f98a9f1283e1168da59f9e757cd86bd65d929893fdb0102687108c802c,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241102.csv.gz,2916,93ea46a35a0327c78848f652998936b18b95934ed6926cc87b9619751abfa2dd,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241109.csv.gz,2960,719c6a317b124a23b040f4826751306eff60fb5af085832cf2b5ee4eb13385a3,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241116.csv.gz,2978,1e3bda702f63222d1348d4bdaa0db3eb00a66b445fe277436c13159823cd061c,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241123.csv.gz,3013,acc68de8275f110fa660b750534ffe9562025c4db214988d73cd4837aa05ce43,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241130.csv.gz,2953,8332f0f93ff71673f740459bd5abea11d7090ae56053f04586538570ecda6644,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241207.csv.gz,2962,408081ae5c05dcdef3375974156fbdd030f632e816a30e5ea238174fcd7752ea,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241214.csv.gz,2990,f10f305d5ad9e28f1944b14ab1b7d3bb248ae6e551e274adb4a844c50c12fb50,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241221.csv.gz,2981,41daa53a21b85d6dbf1e2f55929d725e2d7decebfeb1d59595fafa4166659c98,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+NDF_20241228.csv.gz,1777,c04f64c7906be41b1fd33447e71c2964b526fe6af08f717ad4944fe4ab00250e,https://data.elexon.co.uk/bmrs/api/v1/datasets/NDF/stream,previous-day national forecasts only
+FUELHH_20230101.csv.gz,32514,6e270f7c6b0fb2efa83d2233ed0696cfd97290f94bc796ed102c96b24fce2ddf,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230108.csv.gz,32451,b7819edee8b6315bc2ae02a2e879f743eaf838f705723df0f5c071215f08cc0d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230115.csv.gz,32570,a3ff684582b178e9c032a369333e6d03971b0a17112bc40dbfa38948e3453360,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230122.csv.gz,32725,2dd1a727b9702651affa08037a18276a4cccabf52eca0c412fb0c7fbe2e9a440,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230129.csv.gz,32618,ac1951d1610d527186ec823251c723f45913a720a3602b1974e98a85860c28c8,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230205.csv.gz,32576,c099dec3b2d0fdc3eaf2dd5946059f25de51484478af82d26d6e5ab02e28da81,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230212.csv.gz,32563,6d31a1f10b52d07ed999a073dba51e498f1f1fc5d7802b092cf359f2d61b1465,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230219.csv.gz,32331,f3017721f064443c44cbe21a4580755c794f5a0a3613cb4cc8e7ad9e549e6c8d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230226.csv.gz,32016,89c29c938d0758c46aed7501c2defde78588482a7d7f19850d9c9710d4554040,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230305.csv.gz,32432,a8dbb9e532fac8b45b9348233ff3ecd514d7e0807d2db842b01678bfca84b01d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230312.csv.gz,31744,67197e7be07b75110c733924507073bb520a30e6e89d78eb871dee46f05c16a8,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230319.csv.gz,32008,8f2c4888324e8f314fc4c34e6c419ae04d30bbbbbd99d47dbfa9bf4c6b55e14d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230326.csv.gz,31371,7b18f9ed35ba768cc8bf8c205d0e39c24e40f784f27388d9fdb3ab983d80e950,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230402.csv.gz,32103,6a8306f47582792d6858fe6c9db5c9c0ac423ecc845e1bf1b7ece2caeb7f95bb,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230409.csv.gz,32343,a105e77406168febfcd3413a8f88df882a264e38aedb41502495e9e6632c845b,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230416.csv.gz,32092,9640921ef2fba6256b87b2296f9dc62a8c82b6702256d1954abca1b2de86c027,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230423.csv.gz,31518,4804718c63a2efc94df046e65ebec29112e662a910dcf15e9980cbdccb3476b6,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230430.csv.gz,31674,2442419d13e63a4914ae29458920ea1bdcd1c557365abc15ccfd509d1efa482d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230507.csv.gz,31590,5865fcbe95dc62d12468dac28a3ba4796c7237b096a17dbb96782b03d0a312ce,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230514.csv.gz,30850,799b3b6e5087943210998cdd39556ab61abdb1df9e6f9c88bd23aa9e54d41301,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230521.csv.gz,31048,11e145b0f3e2dfd6ac18942629faad0d9b6911a8ef0932b3ef77d56ac8802966,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230528.csv.gz,31090,38ab2177573a3790b1deb588f6d273d675f662df404de78c0b378f0b55b3be48,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230604.csv.gz,31509,5a5e71def1b52474dbd1f65d750f6238b1c79e0a81a145dc687f726b3924deac,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230611.csv.gz,31394,557de0e5641224a2d91eeff78285d1d0a7ca2fd1e946f36766fb818e57030eb3,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230618.csv.gz,32031,1709e213b6a67cb232239ec91577dd77e4a0361e9c6698f2c898592c26ba8fe9,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230625.csv.gz,32397,5a8ddf45f66e99cfb1e4c7091e6cf7f432bb916cb7a1f957f13d05f6504e5147,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230702.csv.gz,32214,1ea98d5c65f0c6a5c3f036c7287acbb4b399308b960385e25567738535acea79,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230709.csv.gz,32402,0d655f407a8531828bced3843b5448237c34646075b6f31a3ec26011f22c8faa,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230716.csv.gz,32334,44b71b1781d195cfc4349a1e11fbe0d4054446f0c7d150f2e4692b8656fe134e,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230723.csv.gz,32158,96b5288ce30bc06f72baf044ccb2ae01260d1bbabb0bc10171ba48e41de76f84,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230730.csv.gz,31740,a7e15e0ee8f3536a3aff5a980ba757f1368f526890b7ab2d34588e8a493c5f3f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230806.csv.gz,32004,379bee1236c0df8572d1132d5d333968840aedd6ef257ce202f53c2775d3704f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230813.csv.gz,32285,97252af10f601bcfb5d57e1bc04c5db01aa9ba70c9bb4ac513db1e8a3e5e94c0,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230820.csv.gz,32223,a9aab6d8e3dbe181784e47a2a80dcdc32c856e1fd801687a690625acf42f2771,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230827.csv.gz,31749,32e4ab70063ad9ee0d0ec4eb6417151291059b427341a4144cd5357a0db591ac,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230903.csv.gz,31929,339c618a2dc00404369114a8c50c380bfb8c16ab76c327b92b0837a932c4f4eb,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230910.csv.gz,32155,d0d0366b7edbd614f73b526eed6d8c769dc17267f85b359bb4a51a928bc2e2bc,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230917.csv.gz,31909,efd9fb1a33a89268d80f3d7c6abfe7b5b884ddd4375608a3abf09bdbd58fff65,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20230924.csv.gz,32331,e1b7305f61db52496ec69fb5569f9cd7f75d08d72c33edc02641a0522a9a2218,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231001.csv.gz,31900,65e5d687fb72e5c07875d83aeb5d8bd560f78d2cccc37d685049f6e5a87b2340,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231008.csv.gz,32206,e75c3d9531d117387838fae688ef292185b4b247a25dda04da818c1b26b6372a,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231015.csv.gz,31932,f603af9b93e54631892090f68770994096c06c7c11215c19c7982fb3edb5c7bf,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231022.csv.gz,31438,42196c583e779682a96522e3e8d2ca2a73af72d39be8e751a9b245ca7a12c615,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231029.csv.gz,32080,71532a2ed215b360ade5dbe7f634e5cefe9da53c78cab570989bb3cec4bfd160,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231105.csv.gz,32101,f9dc6b6079445d6efd76820246bc22ba26629dac38ce7b96e2d15156acfddb2c,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231112.csv.gz,31910,2c5136804df1cb21e4e73951bbb61031c2951761912ac85b052bc0cdbef5175e,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231119.csv.gz,32670,ef4bb4318f61d5edf2bb07e41f52bcee96cf7b3725ca11319ba4dce48a7820d1,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231126.csv.gz,33540,57aad4862a784616e95c99d474112cb96772c3f34152ab030ac829f0d04f43b4,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231203.csv.gz,33785,641fa0bd48ed4da8caffa6ed84cb63a61015ec6abd8ea56ff32e21c4cfd95fe7,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231210.csv.gz,33726,e4a9ec5bc38d411a4507626be4cf964e4b1ac9c25e0251640fbccb39743013d8,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231217.csv.gz,33555,16f4fafe8ae18b4e889a4004e63248565de55b588ecff3254f284763dd39eaf4,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231224.csv.gz,33011,2531dfc1a7e80fa93ed6378874add5b9ccda5d3179dee1f5c1b2d0b87150778b,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20231231.csv.gz,33339,518a956748d628b818624ec8cf6d22a0f4dcd09cde950ee77ed7f19ee3594962,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240107.csv.gz,33973,8efef27acdb61b628ed35fb18cd9c8bf52d6a08655860825e2635193b86831d1,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240114.csv.gz,34096,b47517f01c2ef7456406daabbd2c12e5e5635d6b584850b566903ac488308e53,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240121.csv.gz,33783,372d3cea2d7345912cddc33bf98d3344234a237a5231c24ebb3c42169bc36427,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240128.csv.gz,33602,4869a7a67202726a4ef7e5696a6916d2367d1b585a47d6ecda963c9356260462,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240204.csv.gz,32882,6b783bef3ff10381d9b61d33f77cce5f0e64ac4a684c1389d9df18fa293d0118,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240211.csv.gz,33183,56260c55e92ce9525a45b3cd1e8c2ea57e76225a2349eb64bc1a16336ccb828e,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240218.csv.gz,33407,44da5e4f4060ea6c3297da60c6f57d2aa12da9da467c6fb823cdc708111cbe8f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240225.csv.gz,33577,c5e052dd0c6c125d8a7ab6af3da57937549cbaa057112fd867db4cd72651246d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240303.csv.gz,33572,b5f7fcd78caa961326222c1b00e026029c4f054cb087ba3a5e4023242fdd43b7,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240310.csv.gz,33528,898735b9ad1f61580856e245c5dde9be115d1a28334c6838af0f706392719b1b,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240317.csv.gz,33446,a2367bf6d7fc4aeed29110e975026e14252e1a0b840c1ba832cf68e7d4f26aca,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240324.csv.gz,32915,29bb115ae084c0184dfc0df7bcbfcc87f9c9592221613948d50603bcc5a95501,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240331.csv.gz,32804,092182d3033483fdcbed09d6430ec27fe76ba3d3c8c6205f493456193158d9c0,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240407.csv.gz,33546,295a1e6712c842fdebe8604515bbbdd376d2053c562ecc4754b22f9702d7723c,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240414.csv.gz,33304,64e6a237b6f0c2aebae9108838000906b0087ce271f19f64e15fc86b390456a7,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240421.csv.gz,32759,9dbdcb0cce57101c91f9ed385ca24f87c23c729220e05e010b7716e54fa72012,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240428.csv.gz,32332,7f7e7d3cd8fa2f2addd5efc533db44a88e8ee3938edd215ecf56919493bfe1a6,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240505.csv.gz,31994,45bc614b3dca17ab8f2fd5e7848ddc6e66c3296341745047e5f2ecd60798c7b5,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240512.csv.gz,32427,f46eb5f29c09cb3762833b5d5e69697d787692d1ebe29953a7c404a0af9e03cb,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240519.csv.gz,31987,14aff623978b1c9ca5723a3959536cfbd67aabad8e2aa2b0ff83d8a9dbc2d036,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240526.csv.gz,32369,121bae97505c58bfcaa7c2ddba20871a98df4d4a8d35ee392ba3217ae3c1f414,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240602.csv.gz,32774,e6ac5087c3ec9d28ef08db34eb8910604f460b36bb39fd1048c100e30785641e,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240609.csv.gz,32413,ec71a609a1af26099a3383b945d0bc7b7ce6ba3e43b46b217eada7047d9e6ad1,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240616.csv.gz,32134,876ca3c6d1b286fb24d9d260a6fc9a9f7a45f0102582a10f8f242a1471abb894,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240623.csv.gz,32750,737a83aefe0008de566173058c8ac6b1b454aaa0cb331a0d8335b91b04fbaf0e,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240630.csv.gz,32561,733b6c6b61f7e074f3dda9b34b3ad8d57d4e791abb4054a180a0d3c67ef775c1,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240707.csv.gz,32250,f7b9969d2285a772d3a006cf97d277962ce8692a5568c777b5beb40a2b10e653,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240714.csv.gz,32246,d83c1ceb5c9a2bfb85ab2febe7703190b58df023702f7e018ec7213de85f4ce1,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240721.csv.gz,31626,04b80186128d51a19848ac5a77a5dfc3a5a95a587c807009b0b3ce06c1c77e7f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240728.csv.gz,31481,4bb72764686831f263887a306a4b022f8180462e4b6f730b72a7a1668e7a2641,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240804.csv.gz,33372,88618e933554613a93bb61c9f93019dd1bcf55ea7d817c1b2d7a5c30ff015d24,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240811.csv.gz,34330,5867470be59a02946284616138c1567a59cdf36feaacef88a159db83215fa4ff,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240818.csv.gz,35073,2b1fa09f16a20e59fbb5759304e94d430c7ef92681875cf5ffe39dcd3c926cd3,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240825.csv.gz,35004,0848d96464d4e1b20694deda5783e0426e95d5f88637f3560416faa41db8db45,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240901.csv.gz,34797,18535f56608e481370421448568d7f6bcbf2c545721f05b920ca7a3d9c8109ad,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240908.csv.gz,34185,a762ca5cd45cf2dc9774c103b38f09afebbe051ebcdfa70a1e94fbfca190284b,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240915.csv.gz,33142,6f4527efd21361a43e0bbe6dcb513bcaf8be974b8014ffabb6b3fe34dc6dac9b,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240922.csv.gz,32718,9ba2e0ddb7004a4b0a56b3b3bdfb1df17176138deb93034265b89c2308b33067,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20240929.csv.gz,33294,d4ccfc7933384dcdb8e1d7e72ae9c9bf2ee48ac50d0f69ca04bbd74dcbd8c6eb,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241006.csv.gz,33169,edccfebb7e57ba1e8be15dcfd3e8579bd83c16bb9fa140f36f6e039d4bcac552,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241013.csv.gz,33427,15ab2712ee5970b6c9b6feb5ed10ecb6010bf267c4384285fb8a8628c6ce7975,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241020.csv.gz,33580,47b85812b60058402b4fcdc6370c79bf6cb32d99f59c1018ccb766c57d305acf,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241027.csv.gz,33718,22cb8ad956173ecaa6ec2bf2ec9cfe961500e022128fac20f979a6101cdc756f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241103.csv.gz,33880,ce7aeb4eac8b63feb9dd5f151b38ad9d9281c10c156591b61614238557c18634,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241110.csv.gz,34017,6926f118cb2088f082e5f5275a8b0edc444785be87ea8582cc7a3768c9856595,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241117.csv.gz,34347,6af9f5ba9b2f583361eb98e527ee82ec40a9f7611f505de87b5bba98eed09e14,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241124.csv.gz,34073,5432bd45e2dc270255aec09bf1ed58b4677304d3dadb17999fac31e086c09838,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241201.csv.gz,34778,64688e6fed26e36a9f49f6a44099ee3fc04aa89015786aa2d1823ee3ba4bbe8d,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241208.csv.gz,33986,30791a5b3af8378eb67096a4d045773165e38560698e55fc44af6642da30ffc7,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241215.csv.gz,34176,edff2db8c2cc1bc4e96892ccfcc247bd3bc216b0e20669af9a020c886640aebc,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241222.csv.gz,33995,b058ec85038b86df77e7b2d9a9d2e4321a22a4aa0f1eb54f6d88f57113d9e90f,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records
+FUELHH_20241229.csv.gz,14695,29607c801d8553ca69219e0b7befb09ff83de52b06881825792c5b0e4827e70c,https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream,source records

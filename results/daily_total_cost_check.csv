@@ -1,0 +1,2 @@
+outcome,specification,term,estimate,se,lower,upper,n,clusters,r_squared,units
+cost_gbp_per_hour,Complete UTC days: total pounds on daily GWh,wind_forecast,31170.013880590,1841.715795043,27474.340764635,34865.686996545,359,53,0.679329026,GBP per GWh of forecast wind

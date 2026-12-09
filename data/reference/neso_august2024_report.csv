@@ -1,0 +1,4 @@
+component,reported_gbp_million,period,source_url,source_table
+Total,291.9,2024-08,https://www.neso.energy/document/346236/download,"September 2024 monthly report: Balancing Costs detailed breakdown; August comparison column"
+Constraints,228.0,2024-08,https://www.neso.energy/document/346236/download,"September 2024 monthly report: Constraint Costs - TOTAL; August comparison column"
+Frequency control,30.2,2024-08,https://www.neso.energy/document/346236/download,"September 2024 monthly report: Fast Reserve 15.1 plus Response 15.1; August comparison column"

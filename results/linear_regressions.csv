@@ -1,0 +1,4 @@
+outcome,specification,term,estimate,se,lower,upper,n,clusters,r_squared
+system_costs,Calendar only,wind_forecast,1.417261139,0.074886252,1.266990881,1.567531397,8751,53,0.552941612
+system_costs,Add forecast demand,wind_forecast,1.283949844,0.072268663,1.138932161,1.428967526,8751,53,0.583587097
+system_costs,Add embedded solar (main),wind_forecast,1.271399794,0.073013952,1.124886581,1.417913007,8751,53,0.584490783

@@ -72,12 +72,29 @@ def build():
     half["demand"] = load.ND / 1000
     half["demand_forecast"] = demand_da.demand / 1000
     half["wind"] = wind.Total / 1000
+    half["solar"] = load.EMBEDDED_SOLAR_GENERATION / 1000
     half["wind_forecast"] = wind_da.Incentive_forecast.where(valid) / 1000
     half["wholesale_price"] = spot
     half["cost_gbp_per_hour"] = 2 * cost[cost_fields].sum(axis=1, min_count=6)
+    component_names = ["energy_imbalance", "frequency_control", "positive_reserve",
+                       "constraints", "negative_reserve", "other"]
+    for source, name in zip(cost_fields, component_names):
+        half[name + "_gbp"] = 2 * cost[source]
     half["emis_tCO2"] = fuel[factors.index].mul(factors).sum(axis=1, min_count=4)
     hour = strict_hour(half)
     hour["system_costs"] = hour.cost_gbp_per_hour / (hour.demand * 1000)
+    for name in component_names:
+        hour[name] = hour[name + "_gbp"] / (hour.demand * 1000)
+    # Paper equation (5): subtracting a common current value does not change SD.
+    # Do this on the full calendar BEFORE restricting the regression sample.
+    hour["volatility_24h"] = hour.wind.shift(1).rolling(24, min_periods=24).std(ddof=1)
+    hour.index.name = "time_utc"
+    local = hour.index.tz_convert("Europe/London")
+    hour["local_hour"] = local.hour
+    hour["local_date"] = local.strftime("%Y-%m-%d")
+    hour["month_of_sample"] = local.strftime("%Y-%m")
+    hour["week"] = local.strftime("%G-%V")
+    hour.to_csv(DATA / "gb_hourly.csv", float_format="%.10f")
     date = calendar(hour)
     columns = ["demand", "demand_forecast", "wind", "wind_forecast", "wholesale_price", "system_costs", "emis_tCO2"]
     market = date.join(hour[columns])

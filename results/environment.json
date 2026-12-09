@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-12-09T20:49:42.668190+00:00",
+  "note": "Hashes of the cache used for this run; recorded time is not original retrieval time.",
+  "python": "3.13.0",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "statsmodels": "0.14.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbclient": "0.10.4",
+    "nbformat": "5.10.4"
+  }
+}
