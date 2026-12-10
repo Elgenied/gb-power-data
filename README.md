@@ -2,9 +2,10 @@
 
 How much do balancing costs change when more wind is available, and does variability in wind output make a difference?
 
-I explore these questions using public NESO and Elexon records, following the empirical approach in Petersen, Reguant and Segura's [*Measuring the Impact of Wind Power and Intermittency*](https://doi.org/10.1016/j.eneco.2023.107200). The project follows the data from half-hourly source files through cleaning, regression and interpretation.
+I explore these questions using public NESO and Elexon records, following the empirical approach in Petersen, Reguant and Segura's [*Measuring the Impact of Wind Power and Intermittency*](https://doi.org/10.1016/j.eneco.2023.107200).
 
-The main sample contains **8,751 hours in 2024**. The 2023 records are used to investigate coverage and check sensitivity. The geographical scope is Great Britain: England, Scotland and Wales.
+The project follows the data from half-hourly source files through cleaning, regression and interpretation.
+
 
 ![Adjusted costs and marginal wind associations](figures/02_total_costs.png)
 
