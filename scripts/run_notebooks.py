@@ -9,7 +9,8 @@ import nbformat
 from nbclient import NotebookClient
 
 ROOT = Path(__file__).resolve().parents[1]
-names = sys.argv[1:] or ["01_data.ipynb", "02_regressions.ipynb", "03_figures_and_findings.ipynb"]
+names = sys.argv[1:] or ["01_data.ipynb", "02_linear_regression.ipynb", "03_robustness_checks.ipynb",
+                         "04_annual_and_nonlinear_effects.ipynb"]
 if sys.platform == "win32":
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 with tempfile.TemporaryDirectory(prefix="gb-wind-kernel-") as directory:

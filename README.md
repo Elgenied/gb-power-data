@@ -1,65 +1,46 @@
-# Wind and balancing costs in Great Britain
+# Wind forecasts and balancing costs in Great Britain
 
-How much do balancing costs change when more wind is available, and does variability in wind output make a difference?
+Would an extra gigawatt-hour of wind make the same difference to balancing costs on a calm day as it would on a windy one?
 
-I explore these questions using public NESO and Elexon records, following the empirical approach in Petersen, Reguant and Segura's [*Measuring the Impact of Wind Power and Intermittency*](https://doi.org/10.1016/j.eneco.2023.107200).
+I started looking into this after an energy economics workshop. I came across a [study of the Spanish electricity market](https://doi.org/10.1016/j.eneco.2023.107200) by Claire Petersen, Mar Reguant and Lola Segura and wanted to see how their approach would work with British data.
 
-The project follows the data from half-hourly source files through cleaning, regression and interpretation.
+## What I found
 
+Across 66,849 hours from April 2018 to December 2025, an extra GWh of day-ahead forecast wind was associated with **£1.29 more per MWh of national demand** in reported balancing costs.
 
-![Adjusted costs and marginal wind associations](figures/02_total_costs.png)
+That average hides quite a bit. Take two increases of the same size. When the forecast goes from 3 to 4 GWh, the model estimates a rise of about £0.72 per MWh of demand. From 15 to 16 GWh, the estimate is £2.00. At the very lowest wind levels there's too much uncertainty to tell whether costs rise or fall.
 
-## Read the notebooks
+I use six categories of costs published by NESO. Together they cover only part of the balancing bill. These estimates leave open how much of the difference comes from network constraints, forecast errors or other conditions on the system.
 
-1. **[Data: fetch, clean and check](notebooks/01_data.ipynb)** — trace one hour to its sources, convert MW to MWh, handle clock changes, check forecast timestamps and reconcile cost definitions.
-2. **[Regressions](notebooks/02_regressions.ipynb)** — estimate a linear relationship, build a five-piece regression spline, add the paper's 24-hour variability measure and test alternative specifications.
-3. **[Figures and findings](notebooks/03_figures_and_findings.ipynb)** — compare adjusted cost levels, marginal associations, cost categories, variability, prices and estimated emissions.
+## Notebooks
 
-All three notebooks include executed tables and figures. The [methods note](METHODS.md) connects each analysis to the paper's equations and figures. The [source guide](SOURCES.md) explains the input fields, units, coverage and licences.
+The tables and figures are saved in the notebooks. For the two charts, go straight to [notebook 4](notebooks/04_annual_and_nonlinear_effects.ipynb).
 
-## What the estimates show
+1. [Building the hourly dataset](notebooks/01_data.ipynb) — how I matched the forecasts, settlement periods and costs across sources.
+2. [Linear regression](notebooks/02_linear_regression.ipynb) — summary statistics and the four specifications in Tables 1 and 2.
+3. [Robustness checks](notebooks/03_robustness_checks.ipynb) — what changes when I use metered wind, compare different hours or aggregate costs by day.
+4. [Annual and nonlinear estimates](notebooks/04_annual_and_nonlinear_effects.ipynb) — how the relationship varies across years and at different levels of forecast wind.
 
-In the main linear model, an extra GWh of forecast wind is associated with **£1.27 more reported balancing cost per MWh of national demand**, with a week-clustered 95% interval of **£1.12–£1.42**. The estimate is £1.24 with date and hour controls.
+## A note on the demand forecasts
 
-The spline suggests a larger marginal association in the highest wind quintile than the lowest: approximately **1.94 versus 0.60**, in the same units. Constraints account for most of the relationship. These are GB estimates; the model is not fitted to reproduce the Spanish results.
+I originally wanted ten years of data. The half-hourly cost files I found start in April 2018, and Elexon's demand forecasts have gaps. I used forecasts published by Ofgem and NESO to recover earlier observations. Where neither source had both half-hours, I left the hour out of the regression. I didn't interpolate.
 
-The additional variability interactions are less conclusive: their joint test has **p = 0.052**. This is limited evidence under the chosen specification, not proof that variability has no effect.
+The archives use different publication times. On the 39,301 hours where I could compare both sources directly, switching between them changed the wind coefficient by less than 0.0001. That check is in notebook 3.
 
-## Two data limitations that shape the analysis
+## Running the analysis
 
-**The cost series is a subtotal.** NESO's six half-hourly cost categories sum to £245.52 million in August 2024. Its broader monthly report gives £291.9 million. The notebook reconciles these scopes and does not invent hourly observations for the difference. All cost results here refer to the reported hourly subtotal, not the complete GB balancing bill.
+From the repository root, in a Python 3.11 virtual environment, run
 
-**Forecast availability matters.** Some archived wind forecasts carry issue timestamps after delivery. The timing screen removes much of summer 2023, which is why 2024 is the main sample. The archive also lacks multiple forecast vintages for each delivery hour, so the paper's forecast-uncertainty decomposition cannot be reproduced. The variability measure is implemented; uncertainty is left unestimated.
-
-These regressions describe conditional associations. They do not establish a complete causal intermittency charge, a household-bill effect or the overall welfare value of wind.
-
-## Run it locally
-
-Use Python 3.11 or newer in a virtual environment, from the repository root:
-
-~~~sh
+```sh
 python -m pip install -r requirements.txt
 python scripts/run_notebooks.py
-~~~
+python scripts/verify.py
+```
 
-The runner uses the same Python interpreter as the command. It executes the three notebooks in order and updates their saved outputs. The first notebook downloads and caches the sources; a fresh run may take several minutes. Alternatively, open the notebooks with:
+The first run downloads the public inputs and caches them under `raw/coverage/`. The notebooks write the hourly files to `data/`, the tables to `results/` and the charts to `figures/`. The verification script checks the sample counts and estimates for the data used here. Revisions by the publishers can change those counts.
 
-~~~sh
-python -m jupyterlab
-~~~
+## Sources
 
-To redraw the figures from the included regression tables without downloading source data:
+I used the [paper](https://mreguant.github.io/papers/Measuring_the_Impact_of_Wind_Power.pdf) and the [authors' Stata code](https://github.com/mreguant/wind-costs-intermittency). The first notebook links to each GB data source. The weather instrument in notebook 3 uses data from the NASA POWER Project at NASA Langley Research Center.
 
-~~~sh
-python scripts/run_notebooks.py 03_figures_and_findings.ipynb
-~~~
-
-Raw files go in raw/ and the rebuilt hourly table in data/gb_hourly.csv. Set the GB_RAW environment variable to reuse a cache elsewhere. A new empty cache directory fetches a new source snapshot. Historical revisions can change results; [source fingerprints](results/source_manifest.csv) identify the files used for the saved analysis.
-
-The public files include aggregate result tables and PNG/PDF figures. Full hourly and provider-level price records are downloaded locally.
-
-## Earlier work
-
-The previous dispatch, investment and regional market exercises are preserved on [archive/market-models](https://github.com/Elgenied/gb-power-data/tree/archive/market-models). They grew out of [Mar Reguant's Electricity Markets Crash Course](https://mreguant.github.io/em-course/). This branch focuses on the empirical wind-cost question.
-
-Supported by National Energy SO Open Data. Contains BMRS data © Elexon Limited copyright and database right 2023–2024. Source data remain subject to their publishers' licences; see [SOURCES.md](SOURCES.md).
+Supported by [National Energy SO Open Data](https://www.neso.energy/data-portal/neso-open-licence). Contains [BMRS data](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/) © Elexon Limited copyright and database right 2018–2025.
